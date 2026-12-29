@@ -10,6 +10,16 @@ I build web applications from the database to the screen, and I use AI and autom
 
 ## Featured projects
 
+### Ghalla Mandi Inventory Management System
+
+Digital records for a grain market that works on paper today. In active development, backend first. [Code](https://github.com/saad0417/Ghalla-Mandi)
+
+- Records crops coming in and going out, in local units such as maund and bags
+- Adds labour, bags, weighing, market fee and transport charges to each movement
+- Keeps customers, banks, accounts and journal entries, with staff roles and permissions
+
+**Built with:** Node.js, Express, MongoDB, JWT, Cloudinary
+
 ### Wapsi
 
 Photo proof and record keeping for car rental companies. Private repository.
@@ -47,7 +57,6 @@ A video sharing platform with its own player and creator studio. [Live site](htt
 |---|---|---|
 | [ShopWithSaad](https://github.com/saad0417/Ecommerce-Store-FrontEnd-) ([live](https://shopwithsaad.vercel.app/)) | Online shop front end with a working cart | React, Redux Toolkit, Tailwind CSS |
 | [MegaBlog](https://github.com/saad0417/MegaBlog2.0) ([live](https://mega-blog2-0.vercel.app)) | Blogging platform with a rich text editor | React, Appwrite, Redux Toolkit |
-| [Ghalla Mandi](https://github.com/saad0417/Ghalla-Mandi) | Management system for a grain market, backend in progress | Node.js, Express, MongoDB |
 | [Booking Management System](https://github.com/saad0417/Booking-Management-System-with-Database-C-SQL-) | Console booking platform with a SQL Server database | C++, SQL Server |
 | [Currency Converter](https://github.com/saad0417/Currency-Converter-React.JS-) ([live](https://currencyxyz.vercel.app/)) | Live exchange rates | React, Tailwind CSS |
 | [Flappy Bird](https://github.com/saad0417/Flappy-Bird-Java-GUI-) | Desktop game with every graphic drawn in code | Java Swing |
