@@ -10,16 +10,6 @@ I build web applications from the database to the screen, and I use AI and autom
 
 ## Featured projects
 
-### Ghalla Mandi Inventory Management System
-
-Digital records for a grain market that works on paper today. In active development, backend first. [Code](https://github.com/saad0417/Ghalla-Mandi)
-
-- Records crops coming in and going out, in local units such as maund and bags
-- Adds labour, bags, weighing, market fee and transport charges to each movement
-- Keeps customers, banks, accounts and journal entries, with staff roles and permissions
-
-**Built with:** Node.js, Express, MongoDB, JWT, Cloudinary
-
 ### Wapsi
 
 Photo proof and record keeping for car rental companies. Private repository.
@@ -29,6 +19,16 @@ Photo proof and record keeping for car rental companies. Private repository.
 - Deposit, fines and damage are settled in one place, and both sides sign one PDF report
 
 **Built with:** Next.js, TypeScript, Express, MongoDB, Python, PyTorch, n8n
+
+### Ghalla Mandi Inventory Management System
+
+Digital records for a grain market that works on paper today. In active development, backend first. [Code](https://github.com/saad0417/Ghalla-Mandi)
+
+- Records crops coming in and going out, in local units such as maund and bags
+- Adds labour, bags, weighing, market fee and transport charges to each movement
+- Keeps customers, banks, accounts and journal entries, with staff roles and permissions
+
+**Built with:** Node.js, Express, MongoDB, JWT, Cloudinary
 
 ### Parsewiser
 
