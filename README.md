@@ -14,8 +14,6 @@ I build web applications from the database to the screen, and I use AI and autom
 
 Photo proof and record keeping for car rental companies. Private repository.
 
-<img src="assets/wapsi.jpg" alt="Wapsi home page: a silver sedan next to a return check that shows one new scratch on the right side" width="820">
-
 - Staff take 8 photos at pickup and the same 8 at return
 - Computer vision suggests what is new, and staff make the decision
 - Deposit, fines and damage are settled in one place, and both sides sign one PDF report
